@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Descargar KōmiVerso</title>
+<title>Lyria-Reader | Descarga la app</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg: #0a0a0d;
-    --bg-soft: #121216;
-    --panel: #17171c;
-    --panel-line: #26262d;
-    --red: #e21f26;
-    --red-dim: #7a1216;
+    --bg: #070609;
+    --bg-soft: #100b12;
+    --panel: rgba(22, 13, 22, .88);
+    --panel-line: rgba(255, 50, 100, .18);
+    --red: #ff174d;
+    --red-dim: #8f1238;
     --white: #f4f4f6;
     --grey: #9797a1;
     --grey-dim: #55555e;
@@ -292,6 +292,93 @@
     color:var(--grey-dim);
     line-height:1.7;
   }
+
+  body{
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(255,23,77,.17), transparent 48%),
+      radial-gradient(ellipse at 0% 75%, rgba(120,12,48,.12), transparent 38%),
+      #070609;
+  }
+  .backdrop{
+    background:
+      radial-gradient(700px 520px at 50% 8%, rgba(255,23,77,.14), transparent 68%),
+      radial-gradient(600px 500px at 100% 100%, rgba(255,23,77,.08), transparent 58%);
+  }
+  .wrap{max-width:560px;padding:38px 22px 30px;}
+  .brandbar{margin-bottom:24px;gap:12px;}
+  .mark{
+    background:linear-gradient(145deg,#ff174d,#780d35);
+    border:1px solid rgba(255,160,185,.45);
+    box-shadow:0 0 26px rgba(255,23,77,.28), inset 0 1px rgba(255,255,255,.2);
+  }
+  .brandname{letter-spacing:.3px;}
+  .brandname b{color:#ff426b;}
+  .hero-logo{
+    display:block;
+    width:min(100%, 390px);
+    aspect-ratio:1;
+    object-fit:cover;
+    margin:0 auto 24px;
+    border-radius:26px;
+    border:1px solid rgba(255,65,110,.38);
+    box-shadow:0 20px 70px rgba(0,0,0,.55), 0 0 38px rgba(255,23,77,.16);
+  }
+  h1{font-size:clamp(30px,7vw,42px);letter-spacing:-.8px;}
+  h1 span{
+    color:#ff315f;
+    text-shadow:0 0 24px rgba(255,23,77,.24);
+  }
+  .lede{max-width:430px;margin-bottom:28px;font-size:15px;}
+  .infocard{
+    background:linear-gradient(145deg,rgba(28,16,28,.96),rgba(15,12,18,.96));
+    border:1px solid rgba(255,60,105,.19);
+    box-shadow:0 16px 45px rgba(0,0,0,.22);
+    border-radius:18px;
+  }
+  .infocard .bar{background:linear-gradient(180deg,#ff5478,#9e123e);box-shadow:0 0 14px rgba(255,23,77,.5);}
+  .dl-btn{
+    background:linear-gradient(105deg,#ff174d,#c20e42 70%,#8c103b);
+    border:1px solid rgba(255,160,185,.28);
+    border-radius:14px;
+    box-shadow:0 12px 34px -12px rgba(255,23,77,.65), inset 0 1px rgba(255,255,255,.22);
+  }
+  .dl-btn:hover{background:linear-gradient(105deg,#ff416d,#d3134c 70%,#a31345);box-shadow:0 16px 40px -10px rgba(255,23,77,.72);}
+  .site-link{
+    background:linear-gradient(145deg,rgba(25,15,25,.96),rgba(13,12,17,.96));
+    border-color:rgba(255,60,105,.2);
+  }
+  .site-link:hover{border-color:rgba(255,60,105,.55);box-shadow:0 0 24px rgba(255,23,77,.09);}
+  .site-link .arrow{background:rgba(255,23,77,.14);}
+  .site-link .arrow svg{color:#ff426b;}
+  .divider{color:#a66c7d;}
+  .divider::before,.divider::after{background:linear-gradient(90deg,transparent,rgba(255,55,100,.28),transparent);}
+  footer{color:#806c78;}
+  .eyebrow{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    color:#ff6687;font-size:10px;font-weight:800;letter-spacing:2.6px;
+    text-transform:uppercase;margin:0 0 12px;
+  }
+  .eyebrow::before,.eyebrow::after{
+    content:"";width:22px;height:1px;background:linear-gradient(90deg,transparent,#ff426b);
+  }
+  .eyebrow::after{transform:scaleX(-1);}
+  .status{
+    display:inline-flex;align-items:center;gap:7px;
+    border:1px solid rgba(255,65,110,.2);border-radius:999px;
+    padding:7px 12px;margin:0 auto 20px;
+    color:#c9aeb8;background:rgba(255,23,77,.055);font-size:11px;
+  }
+  .status i{width:6px;height:6px;border-radius:50%;background:#ff426b;box-shadow:0 0 10px #ff174d;}
+  @media(min-width:700px){
+    .wrap{padding-top:54px;padding-bottom:42px;}
+    .hero-logo{width:350px;margin-bottom:28px;}
+  }
+  @media(max-width:380px){
+    .wrap{padding-left:17px;padding-right:17px;}
+    .hero-logo{border-radius:20px;}
+    .infocard{padding:17px 15px;}
+  }
+
 </style>
 </head>
 <body>
@@ -301,19 +388,24 @@
 <div class="wrap">
 
   <div class="brandbar seq s1">
-    <div class="mark">計</div>
-    <div class="brandname"><b>Kōmi</b>Verso</div>
+    <div class="mark">L</div>
+    <div class="brandname"><b>Lyria</b>-Reader</div>
   </div>
 
-  <h1 class="seq s2">Llévate tu <span>biblioteca</span> al lugar que quieras</h1>
-  <p class="lede seq s3">App de la web komiverso con alguna que otra función que la pagina web no tiene disponible desde el navegador</p>
+  <img class="hero-logo seq s2" src="assets/lyria-reader-logo.png" alt="Lyria-Reader">
+
+  <div class="eyebrow seq s2">TU BIBLIOTECA, SIN LÍMITES</div>
+  <div class="status seq s2"><i></i> Experiencia de lectura para Android</div>
+
+  <h1 class="seq s2">Tus historias favoritas, <span>donde quieras</span></h1>
+  <p class="lede seq s3">Lleva Lyria-Reader contigo y disfruta de una experiencia de lectura diseñada para Android.</p>
 
   <div class="infocard seq s4">
     <div class="bar"></div>
     <div>
       <h2>Qué vas a descargar</h2>
-      <p>Al pulsar "Descargar" se descargara el (<b style="color:var(--white)">.apk</b>) de la app de KōmiVerso para que puedas usarla como una app nativa en tu celular Android.</p>
-      <p>Descarga tus capitulos favoritos en la app; esta opción en la web no esta disponible.</p>
+      <p>Descarga el archivo <b style="color:var(--white)">.APK</b> e instala Lyria-Reader en tu dispositivo Android.</p>
+      <p>Disfruta de funciones pensadas para acompañar tu biblioteca también cuando no estés usando el navegador.</p>
       <div class="filemeta">
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
@@ -331,14 +423,14 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
     Descargar
   </a>
-  <p class="hint seq s5">Android puede bloquear la descarga por ser de <b>origen desconocido</b>: es algo normal, solo acepta lo que te pide y ya te dejara instalar el apk.</p>
+  <p class="hint seq s5">Android puede mostrar una advertencia al instalar aplicaciones descargadas fuera de Google Play. Comprueba siempre que el archivo provenga de nuestros canales oficiales.</p>
 
   <div class="divider seq s6">o si prefieres</div>
 
   <a href="https://komi-verso.vercel.app" class="site-link seq s6">
     <div class="txt">
-      <b>Usar KōmiVerso en el navegador</b>
-      <span>komi-verso.vercel.app</span>
+      <b>Leer en Lyria-Reader</b>
+      <span>Abre nuestra plataforma web</span>
     </div>
     <div class="arrow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -346,7 +438,7 @@
   </a>
 
   <footer>
-    KōmiVerso &middot; lee manga, manhwa y manhua<br>
+    Lyria-Reader &middot; manga, manhwa y novelas<br>
     Esta descarga no proviene de Google Play
   </footer>
 
